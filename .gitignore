@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+!/dist/
+/dist/*
+!/dist/WheelOfFortune.exe
+build/
+.ipynb_checkpoints/
+game.log
+WheelOfFortune.spec
