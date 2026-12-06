@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://gifer.com/ru/1Eq">
-    <img src="https://i.gifer.com/1Eq.gif" alt="Дьяволо поднимается по лестнице — This is a test" width="800" />
+    <img src="https://i.gifer.com/1Eq.gif" alt="обизяна хлоп хлоп" width="800" />
   </a>
 </p>
 
